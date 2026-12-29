@@ -1,8 +1,8 @@
-"""One-sentence alarm clock strike excuse entry for make.fun."""
+"""One-sentence alarm clock entry for make.fun: at 5:59 the alarm negotiates with 2 houseplants by the breakfast bar, and the basil has already signed."""
 
 import os
 
-ENTRY = "My alarm clock went on strike at 6 a.m., demanding weekends off and a snooze button that apologises first."
+ENTRY = "At 5:59, I found my alarm negotiating with 2 houseplants by the breakfast bar; the basil had already signed."
 
 
 def main() -> None:
